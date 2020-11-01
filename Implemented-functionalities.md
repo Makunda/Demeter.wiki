@@ -21,3 +21,9 @@ Create a new use case and attach it to a parent node. The parent node can be a c
 ```python
 CALL tagging.useCases.add( Long IdParent, String Name, Boolean Active );
 ```
+### List Use Case
+List all use case in the database, and return an array containing their name, active status and ID. 
+
+```python 
+CALL tagging.useCases.list()
+```
