@@ -1,3 +1,5 @@
+# Demeter : Intelligence for Imaging
+
 ## Description 
 
 The tagging procedure is a project whose ambition is to industrialize the actions on Imaging.
