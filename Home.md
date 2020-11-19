@@ -15,6 +15,7 @@ The Tagging-Extension comes as an extension for the Neo4j Database with its own 
 
 ## How to use the extension
 
+_For more information, please see the ["Implemented functionalities" page](https://github.com/Makunda/Demeter/wiki/Implemented-functionalities)_
 
 ## Imaging supported version 
 
