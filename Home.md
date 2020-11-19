@@ -1,1 +1,16 @@
-Welcome to the Tagging-Extension wiki!
+## Description 
+
+The tagging procedure is a project whose ambition is to industrialize the actions on Imaging.
+Make it easy to check for application configuration issues, quickly address a list of use cases and get statistics allowing you to get a deeper and clearer view of your application.
+
+It will allow you to quickly get the information you want from Imaging through the creation of Tag and Document.
+Furthermore, the extension includes a module to generate a report based on what was detected in your application, to help you fine-tuning your approach.
+
+The Tagging-Extension comes as an extension for the Neo4j Database with its own enriched knowledge database.
+
+
+
+## Imaging supported version 
+
+The estension is supported by any version of Imaging >= 2.0.0-beta5. 
+It necessitates the version 4.0 or superior of the Neo4j database 
