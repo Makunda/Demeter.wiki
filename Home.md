@@ -1,4 +1,4 @@
-# Demeter : Intelligence for Imaging
+# Demeter : Intelligence for CAST Imaging
 
 ## Description 
 
@@ -12,7 +12,7 @@ The Tagging-Extension comes as an extension for the Neo4j Database with its own 
 
 ## How to install the extension
 
-_For more information, please refer to the ["Install the extension" page](https://github.com/Makunda/Demeter/wiki/Implemented-functionalities)_
+_For more information, please refer to the ["Install the extension" page](https://github.com/Makunda/Demeter/wiki/Install-the-extension)_
 
 ## How to use the extension
 
