@@ -11,5 +11,11 @@ Once the archive is extracted, you should now see two files :
 * Another zip named "Configuration.zip" containing the knowledge base of the extension ( Do not unzip it, the file will be processed in this format )
 
 ### Step 3 : Install the Neo4j extension 
+Take the .jar package named 'demeter-%VERSION%.jar' in the target repository. Drag & drop this file in the Neo4j plugin folder ( By default this folder is located in %CAST IMAGING INSTALLATION FOLDER%\neo4j\plugins )
+
+After this operation, you'll have to restart your Neo4J instance. The service to restart is labeled "CAST Imaging System - Neo4j Graph Database"
+💡 If you try to replace an existing plugin file, you'll have to stop the instance first.
+
+:warning: Don't forget to allow this extension in your Neo4j configuration file. For more information, please refer to the [official documentation](https://neo4j.com/docs/operations-manual/4.1/security/securing-extensions/)
 
 ### Step 4 : Import the knowledge-base 
