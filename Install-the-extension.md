@@ -20,3 +20,14 @@ After this operation, you'll have to restart your Neo4J instance. The service to
 :warning: Don't forget to allow this extension in your Neo4j configuration file. For more information, please refer to the [official documentation](https://neo4j.com/docs/operations-manual/4.1/security/securing-extensions/)
 
 ### Step 4 : Import the knowledge-base 
+
+Once the extension is installed, the first step will be to import the knowledge-base.  
+Open your navigator and type the url of your Neo4j Server ( for a local installation, the server should be under [localhost:7474](http://localhost:7474/) ). A Neo4j web browser console should now be displayed asking you to log into the system. Log into it. By default credentials are _neo4j/imaging_.  
+:warning: If the 'log tile' is not showing up type `:server connect` to open it.
+After this step, type `CALL tagging.import("C:/Users/Jhon/PATH_TO_KNOWLEDGE_BASE/knowledge-base_2020_11_20_145956.zip")`.
+If the operation is successful, the knowledge-base is now correctly loaded and ready to be executed
+
+### Following steps
+Please refer to the 
+
+
