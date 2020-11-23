@@ -8,6 +8,7 @@ CALL demeter.set.outputDirectory("C:/Users/VALID_PATH/")
 ```
 
 ## Extract statistics & generate report for your application
+⚠️ _The Output Directory need to be set before this operation._  
 The Demeter extension allows you to quicly generate a report and get your applications insights.  
 >    @param ConfigurationName Name of the configuration ( by default, the name of the configuration is "Configuration_1" )
 >    @param ApplicationName Name of the application to process
@@ -20,6 +21,11 @@ CALL demeter.statistics.highlights("Configuration_1", "Hades");
 ```  
 
 ## Apply tags on your application
+Find and assign tags to objects in your applications. They can be easily found by searching with a filtering by tags. For more information on how to retieve Tags in CAST Imaging, check the official [CAST Imaging documentation](https://doc.castsoftware.com/display/IMAGING/User+Guide+-+Search+for+items)  
+The knowledge base contains a list of use cases that can be either enabled or disabled depending on your needs. Each of these use cases will produce Tags to allow you to quick retrieve them. Example on the use case "Table Unused", the extension will find all the SQL table unused by your application and regroup those findings under the Tag "Demeter_Table unused".  
+All the tags created by the extension will be prefixed by "Demeter_".
+
+
 
 ## Clean the procedures tags 
 
