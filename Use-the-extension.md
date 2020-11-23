@@ -21,10 +21,19 @@ CALL demeter.statistics.highlights("Configuration_1", "Hades");
 ```  
 
 ## Apply tags on your application
-Find and assign tags to objects in your applications. They can be easily found by searching with a filtering by tags. For more information on how to retieve Tags in CAST Imaging, check the official [CAST Imaging documentation](https://doc.castsoftware.com/display/IMAGING/User+Guide+-+Search+for+items)  
-The knowledge base contains a list of use cases that can be either enabled or disabled depending on your needs. Each of these use cases will produce Tags to allow you to quick retrieve them. Example on the use case "Table Unused", the extension will find all the SQL table unused by your application and regroup those findings under the Tag "Demeter_Table unused".  
-All the tags created by the extension will be prefixed by "Demeter_".
+Find and assign tags to objects in your applications. They can be easily found by searching with a "filtering by tags". For more information on how to retrieve Tags in CAST Imaging, please check the official [CAST Imaging documentation](https://doc.castsoftware.com/display/IMAGING/User+Guide+-+Search+for+items)  
+The knowledge base contains a list of use cases that can be either enabled or disabled depending on your needs. Each of these use cases will produce Tags to allow you to quickly retrieve them. For example, the use case "Table Unused" will indicate to the extension to find all the SQL table unused in your application and group those findings under the Tag "Demeter_Table unused".  
+Note that all the tags created by the extension will be prefixed by "Demeter_".  
 
+>    @param ConfigurationName Name of the configuration ( by default, the name of the configuration is "Configuration_1" )
+>    @param ApplicationName Name of the application to process
+```python
+CALL demeter.execute(String ConfigurationName, String ApplicationName);
+```  
+Usage example :  
+```python
+CALL demeter.execute("Configuration_1", "Hades");
+```  
 
 
 ## Clean the procedures tags 
